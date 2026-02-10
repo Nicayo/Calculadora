@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculadora</title>
+    <link rel="shortcut icon" href="../styles/favicon/icons8-calculator-50.png" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/home-calculadora.css">
+</head>
+<body>
+    <h1>CALCULADORA</h1>
+    <div class="calculator">
+        <input type="text" disabled id="display">
+        <div class="box-buttons">
+            <button onclick="clean('')">C</button>
+            <button onclick="back()"><</button>
+            <button onclick="insertToDisplay('/')">/</button>
+            <button onclick="insertToDisplay('*')">*</button>
+            <button onclick="insertToDisplay('7')">7</button>
+            <button onclick="insertToDisplay('8')">8</button>
+            <button onclick="insertToDisplay('9')">9</button>
+            <button onclick="insertToDisplay('-')">-</button>
+            <button onclick="insertToDisplay('4')">4</button>
+            <button onclick="insertToDisplay('5')">5</button>
+            <button onclick="insertToDisplay('6')">6</button>
+            <button onclick="insertToDisplay('+')">+</button>
+            <button onclick="insertToDisplay('1')">1</button>
+            <button onclick="insertToDisplay('2')">2</button>
+            <button onclick="insertToDisplay('3')">3</button>
+            <button onclick="insertToDisplay('0')">0</button>
+            <button onclick="insertToDisplay('.')">.</button>
+            <button onclick="result()">=</button>
+        </div>
+    </div>
+
+    <script src="../controllers/home-calculadora.js"></script>
+</body>
+</html>
